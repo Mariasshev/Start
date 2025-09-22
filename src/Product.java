@@ -1,4 +1,4 @@
-public class Product {
+public abstract class Product implements Purchasable {
 
     // fields
     private String name;
@@ -25,6 +25,9 @@ public class Product {
     public Product() {
 
     }
+
+    @Override
+    public abstract void purchase();
 
     protected void finalize() throws Throwable {
         System.out.println("Product " + name + " is deleted...");
